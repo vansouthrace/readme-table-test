@@ -1,4 +1,4 @@
-# Mobile table test (current real content)
+# Variant test
 
 ## Features
 
@@ -14,7 +14,7 @@
 <tr><td>📦 <strong>ffmpeg bundled</strong></td><td>Runs on Node.js alone, no other install</td></tr>
 </table>
 
-## Requirements
+## Requirements A (control, spare)
 
 <table width="100%">
 <colgroup><col width="35%"><col width="65%"></colgroup>
@@ -23,25 +23,38 @@
 <tr><td>🔵 <strong>Terminal</strong></td><td>Any terminal app on Windows, macOS, or Linux</td></tr>
 </table>
 
-## Fitur
+## Requirements B (no spare)
 
 <table width="100%">
 <colgroup><col width="35%"><col width="65%"></colgroup>
-<tr><td>🎬 <strong>Dua command saja</strong></td><td><code>/soundsticker</code> + <code>/stickerwithoutsound</code></td></tr>
-<tr><td>🎙️ <strong>Alur 2 langkah</strong></td><td>Video bisu, bot minta VN atau audio</td></tr>
-<tr><td>✂️ <strong>Sinkron otomatis</strong></td><td>Ikuti yang terpendek, maks 6 detik</td></tr>
-<tr><td>🧙 <strong>Wizard 4 langkah</strong></td><td>Setup sekali di terminal, kesimpen</td></tr>
-<tr><td>📟 <strong>Panel terminal live</strong></td><td>Log aktivitas berstempel jam</td></tr>
-<tr><td>📱 <strong>QR atau pairing code</strong></td><td>Sesi tersimpan, langsung konek lagi</td></tr>
-<tr><td>💬 <strong>Koreksi command typo</strong></td><td>Dikasih tebakan + daftar command valid</td></tr>
-<tr><td>📦 <strong>ffmpeg bundled</strong></td><td>Jalan cuma modal Node.js, tanpa install lain</td></tr>
+<tr><td>🟢 <strong>Node.js</strong></td><td>Node.js version 20 or newer is required to run the bot</td></tr>
+<tr><td>🟡 <strong>WhatsApp number</strong></td><td>A WhatsApp number, used only for the bot</td></tr>
+<tr><td>🔵 <strong>Terminal</strong></td><td>Any terminal app on Windows, macOS, or Linux</td></tr>
 </table>
 
-## Persyaratan
+## Requirements C (spare first)
 
 <table width="100%">
 <colgroup><col width="35%"><col width="65%"></colgroup>
-<tr><td>🟢 <strong>Node.js</strong></td><td>Node.js versi 20 atau lebih baru</td></tr>
-<tr><td>🟡 <strong>Nomor WhatsApp khusus</strong></td><td>Nomor cadangan, khusus buat bot</td></tr>
-<tr><td>🔵 <strong>Terminal</strong></td><td>Terminal di Windows, macOS, atau Linux</td></tr>
+<tr><td>🟢 <strong>Node.js</strong></td><td>Node.js version 20 or newer is required to run the bot</td></tr>
+<tr><td>🟡 <strong>Spare WhatsApp number</strong></td><td>A WhatsApp number, used only for the bot</td></tr>
+<tr><td>🔵 <strong>Terminal</strong></td><td>Any terminal app on Windows, macOS, or Linux</td></tr>
+</table>
+
+## Requirements D (spare + short node)
+
+<table width="100%">
+<colgroup><col width="35%"><col width="65%"></colgroup>
+<tr><td>🟢 <strong>Node.js</strong></td><td>Node.js version 20 or newer</td></tr>
+<tr><td>🟡 <strong>WhatsApp number (spare)</strong></td><td>A WhatsApp number, used only for the bot</td></tr>
+<tr><td>🔵 <strong>Terminal</strong></td><td>Any terminal app on Windows, macOS, or Linux</td></tr>
+</table>
+
+## Requirements E (no spare + short node)
+
+<table width="100%">
+<colgroup><col width="35%"><col width="65%"></colgroup>
+<tr><td>🟢 <strong>Node.js</strong></td><td>Node.js version 20 or newer</td></tr>
+<tr><td>🟡 <strong>WhatsApp number</strong></td><td>A WhatsApp number, used only for the bot</td></tr>
+<tr><td>🔵 <strong>Terminal</strong></td><td>Any terminal app on Windows, macOS, or Linux</td></tr>
 </table>
